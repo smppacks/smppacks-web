@@ -1,0 +1,14 @@
+# Konfigurasi Cloudflare Pages (projek smppacks-web)
+name = "smppacks-web"
+pages_build_output_dir = "."
+compatibility_date = "2026-11-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "smppacks-db"
+database_id = "ISI_SELEPAS_D1_DICIPTA"
+migrations_dir = "migrations"
+
+[[r2_buckets]]
+binding = "FAIL"
+bucket_name = "smppacks-fail"
