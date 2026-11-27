@@ -1,0 +1,15 @@
+{
+  "name": "SMP F&B Packaging",
+  "short_name": "SMP",
+  "description": "Order kertas bungkus F&B secara borong, cetak logo sendiri dan kumpul mata.",
+  "lang": "ms",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#c1272d",
+  "icons": [
+    { "src": "img/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "img/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
